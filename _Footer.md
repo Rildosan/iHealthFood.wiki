@@ -1,1 +1,0 @@
-**Glossário de Termos de Negócio**
