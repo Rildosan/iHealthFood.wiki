@@ -4,4 +4,3 @@ Contém informações sobre o iHealthFood
 - Glossário de Termos de Negócio
 - Regras de Negócio
 - Material Design
-- 
