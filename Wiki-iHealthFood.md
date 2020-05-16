@@ -4,4 +4,4 @@ Contém informações sobre o iHealthFood
 - Glossário de Termos de Negócio
 - Regras de Negócio
 - Material Design
-- Modelos, Templates e Exemplos
+- [Modelos, Templates e Exemplos ](https://github.com/Rildosan/iHealthFood/wiki/Modelos,-Templates-e-Exemplos)
