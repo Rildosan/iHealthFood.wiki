@@ -5,4 +5,4 @@
 - Regras de Negócio<BR>
 - Material Design<BR>
 - Modelos, Templates e Exemplos<BR>
-- Referências<BR>
+- [Referências](https://github.com/Rildosan/iHealthFood/wiki/Refer%C3%AAncias)
