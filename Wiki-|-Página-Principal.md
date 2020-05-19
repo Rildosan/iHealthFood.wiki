@@ -1,4 +1,4 @@
-**Contém informações sobre o iHealthFood**
+**Informações sobre o iHealthFood**
 
 - Contexto de Negócio: [Business Story](https://github.com/Rildosan/iHealthFood/blob/master/Neg%C3%B3cio/Business%20Story%20v3.pdf)
 
